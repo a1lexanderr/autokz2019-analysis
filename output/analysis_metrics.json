@@ -1,0 +1,1086 @@
+{
+  "market": {
+    "rows": 16437,
+    "units": 30285.0,
+    "revenue_usd": 676648699.11,
+    "avg_check_usd": 22342.7,
+    "median_price_usd": 20700.0,
+    "mean_price_usd": 27920.52,
+    "price_p95_usd": 70629.6,
+    "max_price_usd": 328510.97,
+    "engine_median_l": 2.0,
+    "engine_p75_l": 2.69,
+    "model_year_2019_records_pct": 68.16,
+    "missing_pct": {
+      "model_year": 1.21,
+      "fuel_type": 6.69,
+      "engine_volume": 8.72,
+      "transmission": 14.79,
+      "drive_type": 8.54
+    },
+    "top_brands": [
+      {
+        "key": [
+          "Lada"
+        ],
+        "rows": 1954,
+        "units": 11079.0,
+        "revenue": 107705078.95,
+        "avg_check": 9721.55
+      },
+      {
+        "key": [
+          "Toyota"
+        ],
+        "rows": 2424,
+        "units": 2424.0,
+        "revenue": 99415850.0,
+        "avg_check": 41013.14
+      },
+      {
+        "key": [
+          "Hyundai"
+        ],
+        "rows": 3467,
+        "units": 3467.0,
+        "revenue": 79696274.65,
+        "avg_check": 22987.1
+      },
+      {
+        "key": [
+          "Kia"
+        ],
+        "rows": 822,
+        "units": 2346.0,
+        "revenue": 45415000.0,
+        "avg_check": 19358.48
+      },
+      {
+        "key": [
+          "Nissan"
+        ],
+        "rows": 993,
+        "units": 1588.0,
+        "revenue": 38019008.11,
+        "avg_check": 23941.44
+      },
+      {
+        "key": [
+          "Lexus"
+        ],
+        "rows": 525,
+        "units": 525.0,
+        "revenue": 32943202.03,
+        "avg_check": 62748.96
+      },
+      {
+        "key": [
+          "BMW"
+        ],
+        "rows": 208,
+        "units": 437.0,
+        "revenue": 28690355.58,
+        "avg_check": 65652.99
+      },
+      {
+        "key": [
+          "Volkswagen"
+        ],
+        "rows": 461,
+        "units": 1023.0,
+        "revenue": 21090835.22,
+        "avg_check": 20616.65
+      },
+      {
+        "key": [
+          "GAZ"
+        ],
+        "rows": 1138,
+        "units": 1138.0,
+        "revenue": 20207865.46,
+        "avg_check": 17757.35
+      },
+      {
+        "key": [
+          "Skoda"
+        ],
+        "rows": 368,
+        "units": 777.0,
+        "revenue": 19728737.75,
+        "avg_check": 25390.91
+      }
+    ],
+    "top_models": [
+      {
+        "key": [
+          "Lada",
+          "Vesta"
+        ],
+        "rows": 621,
+        "units": 2647.0,
+        "revenue": 31042773.68,
+        "avg_check": 11727.53
+      },
+      {
+        "key": [
+          "Lada",
+          "Granta"
+        ],
+        "rows": 458,
+        "units": 3660.0,
+        "revenue": 26641905.26,
+        "avg_check": 7279.21
+      },
+      {
+        "key": [
+          "Hyundai",
+          "Tucson"
+        ],
+        "rows": 967,
+        "units": 967.0,
+        "revenue": 25581552.86,
+        "avg_check": 26454.55
+      },
+      {
+        "key": [
+          "Toyota",
+          "Camry"
+        ],
+        "rows": 707,
+        "units": 707.0,
+        "revenue": 23791481.12,
+        "avg_check": 33651.32
+      },
+      {
+        "key": [
+          "Toyota",
+          "LC Prado"
+        ],
+        "rows": 451,
+        "units": 451.0,
+        "revenue": 22857321.7,
+        "avg_check": 50681.42
+      },
+      {
+        "key": [
+          "Toyota",
+          "LC200"
+        ],
+        "rows": 301,
+        "units": 301.0,
+        "revenue": 22502388.36,
+        "avg_check": 74758.77
+      },
+      {
+        "key": [
+          "Lada",
+          "4x4"
+        ],
+        "rows": 251,
+        "units": 2469.0,
+        "revenue": 22338600.0,
+        "avg_check": 9047.63
+      },
+      {
+        "key": [
+          "Lada",
+          "Largus"
+        ],
+        "rows": 265,
+        "units": 1682.0,
+        "revenue": 19161900.0,
+        "avg_check": 11392.33
+      },
+      {
+        "key": [
+          "Nissan",
+          "Qashqai"
+        ],
+        "rows": 373,
+        "units": 579.0,
+        "revenue": 14563606.41,
+        "avg_check": 25153.03
+      },
+      {
+        "key": [
+          "Hyundai",
+          "Creta"
+        ],
+        "rows": 718,
+        "units": 718.0,
+        "revenue": 14396139.55,
+        "avg_check": 20050.33
+      }
+    ],
+    "top_regions": [
+      {
+        "key": [
+          "Алматы"
+        ],
+        "rows": 3089,
+        "units": 5840.0,
+        "revenue": 177676082.93,
+        "avg_check": 30423.99
+      },
+      {
+        "key": [
+          "Нур-Султан"
+        ],
+        "rows": 2493,
+        "units": 4387.0,
+        "revenue": 116272405.27,
+        "avg_check": 26503.85
+      },
+      {
+        "key": [
+          "Атырау"
+        ],
+        "rows": 1101,
+        "units": 2332.0,
+        "revenue": 43777740.18,
+        "avg_check": 18772.62
+      },
+      {
+        "key": [
+          "Костанай"
+        ],
+        "rows": 1188,
+        "units": 1998.0,
+        "revenue": 40895842.57,
+        "avg_check": 20468.39
+      },
+      {
+        "key": [
+          "Караганда"
+        ],
+        "rows": 1186,
+        "units": 2092.0,
+        "revenue": 39728131.58,
+        "avg_check": 18990.5
+      },
+      {
+        "key": [
+          "Шымкент"
+        ],
+        "rows": 1129,
+        "units": 1997.0,
+        "revenue": 39322196.32,
+        "avg_check": 19690.63
+      },
+      {
+        "key": [
+          "Усть-Каменогорск"
+        ],
+        "rows": 818,
+        "units": 1755.0,
+        "revenue": 32812790.08,
+        "avg_check": 18696.75
+      },
+      {
+        "key": [
+          "Уральск"
+        ],
+        "rows": 897,
+        "units": 1584.0,
+        "revenue": 30282450.4,
+        "avg_check": 19117.71
+      },
+      {
+        "key": [
+          "Актобе"
+        ],
+        "rows": 877,
+        "units": 1335.0,
+        "revenue": 29633486.53,
+        "avg_check": 22197.37
+      },
+      {
+        "key": [
+          "Актау"
+        ],
+        "rows": 744,
+        "units": 1298.0,
+        "revenue": 24861763.66,
+        "avg_check": 19153.9
+      }
+    ],
+    "segments": [
+      {
+        "key": [
+          "Внедорожники"
+        ],
+        "rows": 7865,
+        "units": 11898.0,
+        "revenue": 348473840.15,
+        "avg_check": 29288.44
+      },
+      {
+        "key": [
+          "Легковые автомобили"
+        ],
+        "rows": 5700,
+        "units": 13202.0,
+        "revenue": 199848767.42,
+        "avg_check": 15137.76
+      },
+      {
+        "key": [
+          "Коммерческие автомобили"
+        ],
+        "rows": 2210,
+        "units": 3099.0,
+        "revenue": 97574545.47,
+        "avg_check": 31485.82
+      },
+      {
+        "key": [
+          "Минивэны"
+        ],
+        "rows": 368,
+        "units": 1790.0,
+        "revenue": 22010355.66,
+        "avg_check": 12296.29
+      },
+      {
+        "key": [
+          "Пикапы"
+        ],
+        "rows": 294,
+        "units": 296.0,
+        "revenue": 8741190.41,
+        "avg_check": 29531.05
+      }
+    ],
+    "classes_top": [
+      {
+        "key": [
+          "B класс"
+        ],
+        "rows": 3199,
+        "units": 10019.0,
+        "revenue": 111492899.86,
+        "avg_check": 11128.15
+      },
+      {
+        "key": [
+          "Полноразмерные SUV"
+        ],
+        "rows": 1211,
+        "units": 1767.0,
+        "revenue": 106333689.8,
+        "avg_check": 60177.53
+      },
+      {
+        "key": [
+          "Компактные SUV"
+        ],
+        "rows": 3007,
+        "units": 3735.0,
+        "revenue": 103035689.88,
+        "avg_check": 27586.53
+      },
+      {
+        "key": [
+          "Среднеразмерные SUV"
+        ],
+        "rows": 1862,
+        "units": 2269.0,
+        "revenue": 89197055.37,
+        "avg_check": 39311.17
+      },
+      {
+        "key": [
+          "Субкомпактные SUV"
+        ],
+        "rows": 1785,
+        "units": 4127.0,
+        "revenue": 49907405.09,
+        "avg_check": 12092.9
+      },
+      {
+        "key": [
+          "D класс"
+        ],
+        "rows": 1080,
+        "units": 1261.0,
+        "revenue": 40443888.06,
+        "avg_check": 32072.87
+      },
+      {
+        "key": [
+          "Крупнотоннажные грузовики"
+        ],
+        "rows": 411,
+        "units": 616.0,
+        "revenue": 35676934.24,
+        "avg_check": 57917.1
+      },
+      {
+        "key": [
+          "C класс"
+        ],
+        "rows": 1168,
+        "units": 1616.0,
+        "revenue": 32870317.69,
+        "avg_check": 20340.54
+      },
+      {
+        "key": [
+          "Малотоннажные грузовики"
+        ],
+        "rows": 1140,
+        "units": 1272.0,
+        "revenue": 26539160.75,
+        "avg_check": 20864.12
+      },
+      {
+        "key": [
+          "Компактвэн"
+        ],
+        "rows": 328,
+        "units": 1748.0,
+        "revenue": 20154893.45,
+        "avg_check": 11530.26
+      }
+    ],
+    "fuel_units": {
+      "D": 866.0,
+      "E": 4.0,
+      "F": 27104.0,
+      "HYB": 8.0
+    },
+    "transmission_units": {
+      "Автомат": 14652.0,
+      "Механика": 11987.0
+    },
+    "drive_units": {
+      "4WD": 10839.0,
+      "FWD": 15396.0,
+      "RWD": 1442.0
+    },
+    "fuel_share_pct": {
+      "F": 96.86,
+      "D": 3.09,
+      "HYB": 0.03,
+      "E": 0.01
+    },
+    "transmission_share_pct": {
+      "Автомат": 55.0,
+      "Механика": 45.0
+    },
+    "drive_share_pct": {
+      "FWD": 55.63,
+      "4WD": 39.16,
+      "RWD": 5.21
+    },
+    "segment_unit_share_pct": {
+      "Легковые автомобили": 43.59,
+      "Внедорожники": 39.29,
+      "Коммерческие автомобили": 10.23,
+      "Минивэны": 5.91,
+      "Пикапы": 0.98
+    },
+    "segment_revenue_share_pct": {
+      "Внедорожники": 51.5,
+      "Коммерческие автомобили": 14.42,
+      "Легковые автомобили": 29.54,
+      "Минивэны": 3.25,
+      "Пикапы": 1.29
+    },
+    "monthly": {
+      "1": {
+        "rows": 1536,
+        "units": 2667.0,
+        "revenue": 58826139.07
+      },
+      "2": {
+        "rows": 1575,
+        "units": 2926.0,
+        "revenue": 61540565.89
+      },
+      "3": {
+        "rows": 1790,
+        "units": 3171.0,
+        "revenue": 70992313.55
+      },
+      "4": {
+        "rows": 2076,
+        "units": 3760.0,
+        "revenue": 82795499.3
+      },
+      "5": {
+        "rows": 1980,
+        "units": 3616.0,
+        "revenue": 84712673.5
+      },
+      "6": {
+        "rows": 1890,
+        "units": 3586.0,
+        "revenue": 82107037.35
+      },
+      "7": {
+        "rows": 1966,
+        "units": 3814.0,
+        "revenue": 86402042.74
+      },
+      "8": {
+        "rows": 1815,
+        "units": 3611.0,
+        "revenue": 78938752.96
+      },
+      "9": {
+        "rows": 1809,
+        "units": 3134.0,
+        "revenue": 70333674.76
+      }
+    },
+    "wholesale": {
+      "definition": "quantity >= 10",
+      "rows": 459,
+      "units": 8606.0,
+      "unit_share_pct": 28.42,
+      "revenue_usd": 114254920.54,
+      "revenue_share_pct": 16.89,
+      "top_companies": [
+        {
+          "key": [
+            "БИПЭК АВТО"
+          ],
+          "rows": 407,
+          "units": 7504.0,
+          "revenue": 75347629.75,
+          "avg_check": 10041.0
+        },
+        {
+          "key": [
+            "Daewoo Bus Kazakhstan"
+          ],
+          "rows": 5,
+          "units": 136.0,
+          "revenue": 11162252.85,
+          "avg_check": 82075.39
+        },
+        {
+          "key": [
+            "СемАЗ"
+          ],
+          "rows": 10,
+          "units": 218.0,
+          "revenue": 7487786.01,
+          "avg_check": 34347.64
+        },
+        {
+          "key": [
+            "Volkswagen Group Rus"
+          ],
+          "rows": 20,
+          "units": 469.0,
+          "revenue": 7425339.33,
+          "avg_check": 15832.28
+        },
+        {
+          "key": [
+            "Автоцентр-Бавария"
+          ],
+          "rows": 6,
+          "units": 61.0,
+          "revenue": 4195161.72,
+          "avg_check": 68773.14
+        }
+      ]
+    },
+    "retail_excl_wholesale": {
+      "rows": 15978,
+      "units": 21679.0,
+      "revenue_usd": 562393778.57,
+      "avg_check_usd": 25941.87
+    }
+  },
+  "mercur": {
+    "rows": 368,
+    "units": 375.0,
+    "revenue_usd": 14696696.21,
+    "avg_check_usd": 39191.19,
+    "median_price_usd": 16749.39,
+    "mean_price_usd": 39336.91,
+    "market_unit_share_pct": 1.24,
+    "market_revenue_share_pct": 2.17,
+    "retail_unit_share_pct": 1.73,
+    "retail_revenue_share_pct": 2.61,
+    "avg_check_vs_market_ratio": 1.75,
+    "avg_check_vs_retail_ratio": 1.51,
+    "brands": [
+      {
+        "key": [
+          "Volkswagen"
+        ],
+        "rows": 270,
+        "units": 277.0,
+        "revenue": 5997424.09,
+        "avg_check": 21651.35
+      },
+      {
+        "key": [
+          "Porsche"
+        ],
+        "rows": 52,
+        "units": 52.0,
+        "revenue": 5113512.7,
+        "avg_check": 98336.78
+      },
+      {
+        "key": [
+          "Audi"
+        ],
+        "rows": 46,
+        "units": 46.0,
+        "revenue": 3585759.43,
+        "avg_check": 77951.29
+      }
+    ],
+    "top_models": [
+      {
+        "key": [
+          "Porsche",
+          "Cayenne"
+        ],
+        "rows": 28,
+        "units": 28.0,
+        "revenue": 2856255.46,
+        "avg_check": 102009.12
+      },
+      {
+        "key": [
+          "Volkswagen",
+          "Polo"
+        ],
+        "rows": 187,
+        "units": 187.0,
+        "revenue": 2762321.36,
+        "avg_check": 14771.77
+      },
+      {
+        "key": [
+          "Volkswagen",
+          "Tiguan"
+        ],
+        "rows": 65,
+        "units": 65.0,
+        "revenue": 2114157.83,
+        "avg_check": 32525.51
+      },
+      {
+        "key": [
+          "Audi",
+          "Q8"
+        ],
+        "rows": 17,
+        "units": 17.0,
+        "revenue": 1521388.33,
+        "avg_check": 89493.43
+      },
+      {
+        "key": [
+          "Porsche",
+          "Panamera"
+        ],
+        "rows": 8,
+        "units": 8.0,
+        "revenue": 1079061.59,
+        "avg_check": 134882.7
+      },
+      {
+        "key": [
+          "Porsche",
+          "Macan"
+        ],
+        "rows": 15,
+        "units": 15.0,
+        "revenue": 1015619.57,
+        "avg_check": 67707.97
+      },
+      {
+        "key": [
+          "Audi",
+          "A6"
+        ],
+        "rows": 7,
+        "units": 7.0,
+        "revenue": 528752.51,
+        "avg_check": 75536.07
+      },
+      {
+        "key": [
+          "Audi",
+          "A8"
+        ],
+        "rows": 4,
+        "units": 4.0,
+        "revenue": 466667.21,
+        "avg_check": 116666.8
+      },
+      {
+        "key": [
+          "Audi",
+          "Q5"
+        ],
+        "rows": 8,
+        "units": 8.0,
+        "revenue": 433237.39,
+        "avg_check": 54154.67
+      },
+      {
+        "key": [
+          "Volkswagen",
+          "Touareg"
+        ],
+        "rows": 3,
+        "units": 3.0,
+        "revenue": 242552.31,
+        "avg_check": 80850.77
+      }
+    ],
+    "regions": [
+      {
+        "key": [
+          "Алматы"
+        ],
+        "rows": 230,
+        "units": 236.0,
+        "revenue": 11237530.89,
+        "avg_check": 47616.66
+      },
+      {
+        "key": [
+          "Нур-Султан"
+        ],
+        "rows": 51,
+        "units": 51.0,
+        "revenue": 1502141.15,
+        "avg_check": 29453.75
+      },
+      {
+        "key": [
+          "Атырау"
+        ],
+        "rows": 41,
+        "units": 41.0,
+        "revenue": 759991.44,
+        "avg_check": 18536.38
+      },
+      {
+        "key": [
+          "Костанай"
+        ],
+        "rows": 11,
+        "units": 12.0,
+        "revenue": 507048.29,
+        "avg_check": 42254.02
+      },
+      {
+        "key": [
+          "Караганда"
+        ],
+        "rows": 21,
+        "units": 21.0,
+        "revenue": 399332.52,
+        "avg_check": 19015.83
+      },
+      {
+        "key": [
+          "Уральск"
+        ],
+        "rows": 14,
+        "units": 14.0,
+        "revenue": 290651.93,
+        "avg_check": 20760.85
+      }
+    ],
+    "segments": [
+      {
+        "key": [
+          "Внедорожники"
+        ],
+        "rows": 143,
+        "units": 143.0,
+        "revenue": 8632599.22,
+        "avg_check": 60367.83
+      },
+      {
+        "key": [
+          "Легковые автомобили"
+        ],
+        "rows": 217,
+        "units": 217.0,
+        "revenue": 5455453.94,
+        "avg_check": 25140.34
+      },
+      {
+        "key": [
+          "Минивэны"
+        ],
+        "rows": 5,
+        "units": 5.0,
+        "revenue": 284190.4,
+        "avg_check": 56838.08
+      },
+      {
+        "key": [
+          "Коммерческие автомобили"
+        ],
+        "rows": 2,
+        "units": 8.0,
+        "revenue": 251411.12,
+        "avg_check": 31426.39
+      },
+      {
+        "key": [
+          "Пикапы"
+        ],
+        "rows": 1,
+        "units": 2.0,
+        "revenue": 73041.55,
+        "avg_check": 36520.77
+      }
+    ],
+    "classes_top": [
+      {
+        "key": [
+          "Полноразмерные SUV"
+        ],
+        "rows": 67,
+        "units": 67.0,
+        "revenue": 5842651.69,
+        "avg_check": 87203.76
+      },
+      {
+        "key": [
+          "B класс"
+        ],
+        "rows": 187,
+        "units": 187.0,
+        "revenue": 2762321.36,
+        "avg_check": 14771.77
+      },
+      {
+        "key": [
+          "Компактные SUV"
+        ],
+        "rows": 65,
+        "units": 65.0,
+        "revenue": 2114157.83,
+        "avg_check": 32525.51
+      },
+      {
+        "key": [
+          "F класс"
+        ],
+        "rows": 12,
+        "units": 12.0,
+        "revenue": 1545728.8,
+        "avg_check": 128810.73
+      },
+      {
+        "key": [
+          "E класс"
+        ],
+        "rows": 9,
+        "units": 9.0,
+        "revenue": 699852.51,
+        "avg_check": 77761.39
+      },
+      {
+        "key": [
+          "Среднеразмерные SUV"
+        ],
+        "rows": 11,
+        "units": 11.0,
+        "revenue": 675789.7,
+        "avg_check": 61435.43
+      },
+      {
+        "key": [
+          "Полноразмерный Минивэн"
+        ],
+        "rows": 5,
+        "units": 5.0,
+        "revenue": 284190.4,
+        "avg_check": 56838.08
+      },
+      {
+        "key": [
+          "Спортивные автомобили"
+        ],
+        "rows": 2,
+        "units": 2.0,
+        "revenue": 269826.08,
+        "avg_check": 134913.04
+      },
+      {
+        "key": [
+          "Микроавтобусы"
+        ],
+        "rows": 2,
+        "units": 8.0,
+        "revenue": 251411.12,
+        "avg_check": 31426.39
+      },
+      {
+        "key": [
+          "C класс"
+        ],
+        "rows": 5,
+        "units": 5.0,
+        "revenue": 113796.19,
+        "avg_check": 22759.24
+      }
+    ],
+    "brand_market_shares": {
+      "Audi": {
+        "mercur_units": 46.0,
+        "brand_units": 46.0,
+        "unit_share_pct": 100.0,
+        "mercur_revenue": 3585759.42566,
+        "brand_revenue": 3585759.42566,
+        "revenue_share_pct": 100.0
+      },
+      "Porsche": {
+        "mercur_units": 52.0,
+        "brand_units": 52.0,
+        "unit_share_pct": 100.0,
+        "mercur_revenue": 5113512.69846,
+        "brand_revenue": 5113512.69846,
+        "revenue_share_pct": 100.0
+      },
+      "Volkswagen": {
+        "mercur_units": 277.0,
+        "brand_units": 1023.0,
+        "unit_share_pct": 27.08,
+        "mercur_revenue": 5997424.089629999,
+        "brand_revenue": 21090835.216760002,
+        "revenue_share_pct": 28.44
+      }
+    },
+    "region_market_shares": {
+      "Алматы": {
+        "mercur_units": 236.0,
+        "mercur_revenue": 11237530.89235,
+        "mercur_unit_share_of_region_pct": 4.04,
+        "mercur_revenue_share_of_region_pct": 6.32,
+        "mercur_unit_share_within_company_pct": 62.93,
+        "mercur_revenue_share_within_company_pct": 76.46
+      },
+      "Нур-Султан": {
+        "mercur_units": 51.0,
+        "mercur_revenue": 1502141.14696,
+        "mercur_unit_share_of_region_pct": 1.16,
+        "mercur_revenue_share_of_region_pct": 1.29,
+        "mercur_unit_share_within_company_pct": 13.6,
+        "mercur_revenue_share_within_company_pct": 10.22
+      },
+      "Атырау": {
+        "mercur_units": 41.0,
+        "mercur_revenue": 759991.43715,
+        "mercur_unit_share_of_region_pct": 1.76,
+        "mercur_revenue_share_of_region_pct": 1.74,
+        "mercur_unit_share_within_company_pct": 10.93,
+        "mercur_revenue_share_within_company_pct": 5.17
+      },
+      "Костанай": {
+        "mercur_units": 12.0,
+        "mercur_revenue": 507048.28694,
+        "mercur_unit_share_of_region_pct": 0.6,
+        "mercur_revenue_share_of_region_pct": 1.24,
+        "mercur_unit_share_within_company_pct": 3.2,
+        "mercur_revenue_share_within_company_pct": 3.45
+      },
+      "Караганда": {
+        "mercur_units": 21.0,
+        "mercur_revenue": 399332.52073,
+        "mercur_unit_share_of_region_pct": 1.0,
+        "mercur_revenue_share_of_region_pct": 1.01,
+        "mercur_unit_share_within_company_pct": 5.6,
+        "mercur_revenue_share_within_company_pct": 2.72
+      },
+      "Уральск": {
+        "mercur_units": 14.0,
+        "mercur_revenue": 290651.92962,
+        "mercur_unit_share_of_region_pct": 0.88,
+        "mercur_revenue_share_of_region_pct": 0.96,
+        "mercur_unit_share_within_company_pct": 3.73,
+        "mercur_revenue_share_within_company_pct": 1.98
+      }
+    },
+    "fuel_share_pct": {
+      "F": 99.73,
+      "D": 0.27
+    },
+    "transmission_share_pct": {
+      "Автомат": 91.64,
+      "Механика": 8.36
+    },
+    "drive_share_pct": {
+      "4WD": 59.92,
+      "FWD": 40.08
+    },
+    "segment_unit_share_pct": {
+      "Легковые автомобили": 57.87,
+      "Внедорожники": 38.13,
+      "Коммерческие автомобили": 2.13,
+      "Минивэны": 1.33,
+      "Пикапы": 0.53
+    },
+    "model_year_counts": {
+      "2017": 17,
+      "2018": 242,
+      "2019": 109
+    },
+    "monthly": {
+      "1": {
+        "rows": 51,
+        "units": 57.0,
+        "revenue": 1416187.11
+      },
+      "2": {
+        "rows": 90,
+        "units": 91.0,
+        "revenue": 2385290.5
+      },
+      "3": {
+        "rows": 57,
+        "units": 57.0,
+        "revenue": 2306444.25
+      },
+      "4": {
+        "rows": 59,
+        "units": 59.0,
+        "revenue": 2233310.96
+      },
+      "5": {
+        "rows": 66,
+        "units": 66.0,
+        "revenue": 2351547.35
+      },
+      "6": {
+        "rows": 8,
+        "units": 8.0,
+        "revenue": 756811.0
+      },
+      "7": {
+        "rows": 14,
+        "units": 14.0,
+        "revenue": 1184825.0
+      },
+      "8": {
+        "rows": 13,
+        "units": 13.0,
+        "revenue": 1031434.04
+      },
+      "9": {
+        "rows": 10,
+        "units": 10.0,
+        "revenue": 1030846.0
+      }
+    }
+  }
+}
