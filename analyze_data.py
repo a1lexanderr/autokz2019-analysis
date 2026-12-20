@@ -18,6 +18,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import seaborn as sns
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 
 from clean_data import CLEAN_CSV, OUTPUT_DIR
 
@@ -292,6 +295,8 @@ def plot_distributions(df: pd.DataFrame) -> None:
     axes[0].set_title("Распределение цены (до $150 тыс.)")
     axes[0].set_xlabel("Цена, USD")
     axes[0].set_ylabel("Число записей")
+    axes[0].xaxis.set_major_locator(MaxNLocator(nbins=6))
+    axes[0].xaxis.set_major_formatter(FuncFormatter(lambda x, _: f"${x / 1000:.0f}k"))
     axes[0].legend()
 
     engine = df["engine_volume"].dropna()
@@ -330,21 +335,39 @@ def plot_brands(df: pd.DataFrame) -> None:
 def plot_regions(df: pd.DataFrame) -> None:
     stats = _group_stats(df, "region").head(12).sort_values("units")
     fig, ax = plt.subplots(figsize=(10, 5))
-    ax.barh(stats.index, stats["units"], color="#55A868", label="Продажи, шт.")
-    ax.set_xlabel("Количество, шт.")
+    ax.barh(stats.index, stats["units"], color="#55A868")
+    ax.set_xlabel("Количество, шт. (нижняя ось)")
     ax.set_title("Топ-12 регионов по продажам автомобилей")
     ax2 = ax.twiny()
-    ax2.plot(stats["revenue"] / 1e6, stats.index, "o", color="#C44E52", label="Выручка")
-    ax2.set_xlabel("Выручка, млн USD")
+    ax2.plot(stats["revenue"] / 1e6, stats.index, "o", color="#C44E52", markersize=5)
+    ax2.set_xlabel("Выручка, млн USD (верхняя ось)")
+    handles = [
+        Patch(facecolor="#55A868", label="Количество, шт. (нижняя ось)"),
+        Line2D(
+            [0],
+            [0],
+            marker="o",
+            linestyle="none",
+            markerfacecolor="#C44E52",
+            markeredgecolor="#C44E52",
+            markersize=6,
+            label="Выручка, млн USD (верхняя ось)",
+        ),
+    ]
+    ax.legend(handles=handles, loc="lower right", fontsize=8, frameon=True, framealpha=0.92)
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "03_regions.png")
     plt.close(fig)
 
 
 def plot_structure(df: pd.DataFrame) -> None:
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
+    fig, axes = plt.subplots(1, 3, figsize=(15, 5.0))
     specs = [
-        ("fuel_type", "Тип топлива", {"F": "Бензин (F)", "D": "Дизель (D)", "E": "Электро (E)", "HYB": "Гибрид (HYB)"}),
+        (
+            "fuel_type",
+            "Тип топлива",
+            {"F": "Бензин (F)", "D": "Дизель (D)", "E": "Электро (E)", "HYB": "Гибрид (HYB)"},
+        ),
         ("transmission", "Коробка передач", {}),
         ("drive_type", "Тип привода", {}),
     ]
@@ -352,14 +375,65 @@ def plot_structure(df: pd.DataFrame) -> None:
     for ax, (col, title, rename) in zip(axes, specs):
         units = df.groupby(col, observed=True)["quantity"].sum().sort_values(ascending=False)
         labels = [rename.get(str(i), str(i)) for i in units.index]
-        ax.pie(
-            units.values,
-            labels=[f"{l}\n{v:,.0f} шт." for l, v in zip(labels, units.values)],
-            autopct="%1.1f%%",
-            colors=colors[: len(units)],
-            startangle=90,
-            textprops={"fontsize": 9},
-        )
+        total = float(units.sum())
+        if col == "fuel_type":
+            # Для топлива доли дизеля/электро/гибрида малы, поэтому подписи
+            # выносим в легенду, а на кольце подписываем только крупную долю.
+            wedges, _ = ax.pie(
+                units.values,
+                colors=colors[: len(units)],
+                startangle=90,
+                wedgeprops={"width": 0.42, "edgecolor": "white", "linewidth": 1},
+            )
+            ax.text(
+                0,
+                0,
+                f"{total:,.0f}\nшт.",
+                ha="center",
+                va="center",
+                fontsize=10,
+                fontweight="bold",
+                color="#1f2937",
+            )
+            for wedge, label, value in zip(wedges, labels, units.values):
+                pct = value / total * 100
+                if pct >= 5:
+                    angle = np.deg2rad((wedge.theta1 + wedge.theta2) / 2)
+                    ax.text(
+                        0.79 * np.cos(angle),
+                        0.79 * np.sin(angle),
+                        f"{label}\n{pct:.1f}%",
+                        ha="center",
+                        va="center",
+                        fontsize=8.5,
+                        color="white",
+                        fontweight="bold",
+                    )
+            legend_labels = []
+            for label, value in zip(labels, units.values):
+                pct = value / total * 100
+                pct_text = f"{pct:.1f}%" if pct >= 0.1 else f"{pct:.2f}%"
+                legend_labels.append(f"{label}: {pct_text} ({value:,.0f} шт.)")
+            ax.legend(
+                wedges,
+                legend_labels,
+                loc="upper center",
+                bbox_to_anchor=(0.5, -0.02),
+                ncol=2,
+                fontsize=7.2,
+                frameon=False,
+                handlelength=1.0,
+                columnspacing=0.8,
+            )
+        else:
+            ax.pie(
+                units.values,
+                labels=[f"{l}\n{v:,.0f} шт." for l, v in zip(labels, units.values)],
+                autopct="%1.1f%%",
+                colors=colors[: len(units)],
+                startangle=90,
+                textprops={"fontsize": 9},
+            )
         ax.set_title(title)
     fig.suptitle("Структура рынка по типам топлива, КПП и привода (известные значения)", fontsize=13)
     fig.tight_layout()
@@ -383,21 +457,32 @@ def plot_monthly(df: pd.DataFrame) -> None:
     axes[0].bar([names[m - 1] for m in months], monthly["units"], color="#4C72B0", alpha=0.8)
     axes[0].set_title("Продажи рынка по месяцам, шт.")
     axes[0].set_ylabel("Количество, шт.")
-    axes[1].plot(
+    left = axes[1]
+    right = left.twinx()
+    market_line = left.plot(
         [names[m - 1] for m in months],
         monthly["revenue"] / 1e6,
         marker="o",
-        label="Весь рынок",
+        color="#4C72B0",
+        label="Весь рынок (левая ось)",
     )
-    axes[1].plot(
+    mercur_line = right.plot(
         [names[m - 1] for m in m_mercur.index],
         m_mercur["revenue"] / 1e6,
         marker="s",
-        label="Меркур Авто",
+        color="#DD8452",
+        label="Меркур Авто (правая ось)",
     )
-    axes[1].set_title("Динамика выручки по месяцам")
-    axes[1].set_ylabel("Выручка, млн USD")
-    axes[1].legend()
+    left.set_title("Динамика выручки по месяцам")
+    left.set_ylabel("Весь рынок, млн USD", color="#4C72B0")
+    right.set_ylabel("Меркур Авто, млн USD", color="#DD8452")
+    left.tick_params(axis="y", colors="#4C72B0")
+    right.tick_params(axis="y", colors="#DD8452")
+    left.set_ylim(0, monthly["revenue"].max() / 1e6 * 1.15)
+    right.set_ylim(0, m_mercur["revenue"].max() / 1e6 * 1.2)
+    handles = market_line + mercur_line
+    labels = [h.get_label() for h in handles]
+    left.legend(handles, labels, loc="upper left", fontsize=8)
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "05_monthly_trend.png")
     plt.close(fig)
@@ -495,11 +580,23 @@ def plot_mercur_brands(df: pd.DataFrame) -> None:
     axes[0].barh(stats.index, stats["units"], color="#4C72B0")
     axes[0].set_title("Меркур Авто: продажи по брендам, шт.")
     axes[0].set_xlabel("Количество, шт.")
-    axes[1].barh(stats.index, stats["revenue"] / 1e6, color="#DD8452")
+    max_units = stats["units"].max()
+    axes[0].set_xlim(0, max_units * 1.18)
+    for i, value in enumerate(stats["units"]):
+        axes[0].text(
+            value + max_units * 0.01, i, f"{value:,.0f}", va="center", fontsize=8.5
+        )
+
+    revenue_mln = stats["revenue"] / 1e6
+    axes[1].barh(stats.index, revenue_mln, color="#DD8452")
     axes[1].set_title("Меркур Авто: выручка по брендам")
     axes[1].set_xlabel("Выручка, млн USD")
-    for ax in axes:
-        ax.set_xlim(0, max(stats["units"].max(), (stats["revenue"] / 1e6).max()) * 1.25)
+    max_revenue = revenue_mln.max()
+    axes[1].set_xlim(0, max_revenue * 1.18)
+    for i, value in enumerate(revenue_mln):
+        axes[1].text(
+            value + max_revenue * 0.01, i, f"{value:.1f}", va="center", fontsize=8.5
+        )
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "07_mercur_brands.png")
     plt.close(fig)
