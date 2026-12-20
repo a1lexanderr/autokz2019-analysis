@@ -5,7 +5,7 @@
 ## Результаты проекта
 
 - **Итоговый датасет:** [`output/autokz2019_clean.csv`](output/autokz2019_clean.csv) — 16 437 строк, 17 столбцов, 30 285 проданных автомобилей, выручка $676,65 млн.
-- **Отчёт:** [`REPORT.md`](REPORT.md) — описание очистки, EDA, KPI «Меркур Авто», выводы и рекомендации.
+- **Отчёт:** [`REPORT.md`](REPORT.md) — описание очистки, EDA, KPI «Меркур Авто», выводы и рекомендации; PDF-версия — [`REPORT.pdf`](REPORT.pdf).
 - **Графики:** [`output/figures/`](output/figures/) — 7 визуализаций в PNG.
 - **Метрики и сводки:** [`output/analysis_metrics.json`](output/analysis_metrics.json), [`output/analysis_summary.md`](output/analysis_summary.md), [`output/cleaning_summary.json`](output/cleaning_summary.json).
 - **Исходные данные:** [`autokz2019.csv`](autokz2019.csv) (разделитель `;`, десятичная запятая, кодировка UTF-8).
